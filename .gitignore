@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+*.pem
+payload.json
+*.log
+target/
+build/
+out/
+.idea/
+*.iml
+.vscode/
